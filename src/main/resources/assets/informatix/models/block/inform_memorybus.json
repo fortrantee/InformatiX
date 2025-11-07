@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "informatix:block/informmemorybusdown",
+    "up": "informatix:block/informmemorybusup",
+    "north": "informatix:block/informmemorybusfront",
+    "east": "informatix:block/informmemorybusleft",
+    "south": "informatix:block/inrormmemorybusback",
+    "west": "informatix:block/informmemorybusright",
+    "particle": "informatix:block/informmemorybusdown"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "informatix:blocks/inform_memorybus",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "informatix:inform_memorybus"
+        }
+      ]
+    }
+  ]
+}

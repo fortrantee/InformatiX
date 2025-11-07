@@ -1,0 +1,58 @@
+{
+  "mod_elements": [
+    {
+      "name": "InformMEMORYBUS",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "inform_memorybus",
+      "metadata": {
+        "files": [
+          "src/main/java/net/infomatixmod/informatix/block/InformMEMORYBUSBlock.java",
+          "src/main/resources/data/informatix/loot_table/blocks/inform_memorybus.json",
+          "src/main/resources/assets/informatix/models/block/inform_memorybus.json",
+          "src/main/resources/assets/informatix/models/item/inform_memorybus.json",
+          "src/main/resources/assets/informatix/blockstates/inform_memorybus.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "block.informatix.inform_memorybus": "Inform MEMORYBUS"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/infomatixmod/informatix/InformatixMod.java",
+      "src/main/java/net/infomatixmod/informatix/init/InformatixModBlocks.java",
+      "src/main/java/net/infomatixmod/informatix/init/InformatixModItems.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "informatix",
+    "modName": "InformatiX",
+    "version": "1.0.0",
+    "author": "Илья, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.infomatixmod.informatix"
+  },
+  "mcreatorVersion": 202500228610
+}
